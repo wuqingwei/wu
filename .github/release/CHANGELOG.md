@@ -4,6 +4,42 @@ All notable user-facing changes to Wu are listed here, newest first.
 
 ## Unreleased
 
+- Add support for opening projects in Dev Containers.
+- Replace aws-lc with ring for https.
+- Fix Chinese and other input methods stopping on Linux X11.
+- Fix Node.js language servers failing in projects with old node versions pinned.
+- Fix config files opening as JSON instead of JSONC.
+
+## 1.5.0 - 2026-11-22
+
+- Add support for Antigravity.
+- Thinner, rounded scrollbar in the editor.
+- Much lower CPU use while agents are working, and smoother long chats.
+- Agents left idle for 15 minutes are terminated till the next message is sent.
+- Faster Git refresh and commit history in large repositories.
+- Faster search panel on files with very long lines.
+- Fix Mermaid rendering issues.
+
+## 1.4.0 - 2026-11-21
+
+- Support git ops like cherry-pick, merge, and squash.
+- Add tree graph to Git panel's History.
+- Support Mermaid diagrams in markdown preview.
+- Faster startup when reopening long agent chats.
+- Fix long file names stretching PDF and image tabs.
+- Fix terminal not picking up new env vars without Wu restart on Windows.
+- Show "Open with Wu" in context menu on Windows 11 when the classic Windows 10 menu is enabled.
+- Respect the system's dark or light mode in the Windows installer.
+
+## 1.3.0 - 2026-11-14
+
+- Fix the Git panel's History tab opening at the oldest commit.
+- Add touchscreen support on Linux and Windows.
+- Fix the search panel's action buttons doing nothing when out of focus.
+- Show a Repositories list in the Git panel when a project has more than one repository.
+- Reorder project tabs in the title bar by dragging them.
+- Give files associated with Wu on Windows distinct icons.
+
 ## 1.2.2 - 2026-11-11
 
 - Fix the Git panel going stale after running git commands outside Wu.
